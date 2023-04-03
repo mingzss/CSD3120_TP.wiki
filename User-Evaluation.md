@@ -31,7 +31,9 @@ For this question, most users agree that they felt the sense of "being there" in
 ## Post-Interview Question
 
 For presence, the post-interview question we asked the users were:
+
 ### What were some features or interactions that were not realistic and broke immersion in the virtual world?
+
 One particular response for this was:
 
 "While the meshes in the environment had a realistic shape, they were also pretty much also completely untextured. This definitely would not occur in the real world and hence it made me feel like I was not really there".
@@ -51,8 +53,10 @@ This question was quite an important one for our application, as we did not real
 
 ## Post-Interview Question
 
-For flow, the post-interview question we had asked the users were:
+For flow, the post-interview question we asked the users were:
+
 ### What was the most enjoyable about your experiences in the virtual world?
+
 One particular response for this was:
 
 "The most enjoyable experience for me was spawning many molecules and just throwing them around. Sometimes I accidentally threw it into the beaker and it just went in. I did not know that I could do that and I was like 'Woah wait!'".
@@ -73,7 +77,9 @@ This question tackles eye strain in general and how hard it is for users to comp
 ## Post Interview Question
 
 For cyber-sickness, the post-interview question we asked was:
+
 "Did you feel physically unwell in any particular way, and if so can you describe what you felt?"
+
 One particularly interesting response to this was:
 
 "My eyes felt a little tired after teleporting around the room many times, but I think it was just because some places I teleported to were places I was not supposed to go to."
