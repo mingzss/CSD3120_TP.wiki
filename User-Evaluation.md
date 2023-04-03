@@ -10,7 +10,9 @@ However, we also asked a few questions in a short interview once their experienc
 
 ## These aspects include 3 dimensions:
  **- Presence**
+
  **- Flow**
+
  **- Cyber-Sickness**
 
 The users rate their experiences based on a set of fixed questions, and with this data, we can determine how well our project fares across each dimension of creating an immersive experience for our users. We selectively chose the questions, that stem mostly from the IPQ, FSS and VRSQ, that best evaluate the project we have created.
