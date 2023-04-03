@@ -19,6 +19,7 @@ The users rate their experiences based on a set of fixed questions, and with thi
 
 We decided to showcase one question from each dimension in this wiki for evaluation here, but the full list of questions can be found in the excel sheet "UserEvaluation.xlsx".
 
+
 ## The first section of the questionnaire is on Presence.
 
 This section aims to evaluate how real the environment feels to the user and how much they feel like they are truly a part of the created environment.
@@ -45,6 +46,7 @@ This answer was very valid in our case, as we did not have the time to find free
 ## Adjustments Made after Evaluation
 Following up on the feedback, we definitely could not provide any textured versions of the environmental models that we had. Instead, we double-checked the scale of objects to make sure they look as realistic as possible, for eg. Tray, Beaker. We also made sure that the environment had the correct bounding boxes for physics objects, this made interactables collide with the environment accurately, to provide more realism.
 
+
 ## The second section of the questionnaire is on Flow.
 
 This section aims to evaluate how involved they feel in the virtual world, and how in control and enjoyable their experience in the virtual world is.
@@ -70,6 +72,7 @@ This answer gave us insight that this user generally loves the physics involved 
 
 ## Adjustments Made after Evaluation
 To follow up on the feedback and questionnaire results, we tried to provide more guidance for users with GUI elements placed on objects of interest and hint at the user on what they could do in the virtual world. For eg. adding a text plane to the research computer to tell them how this feature works.
+
 
 ## The third and final section of the questionnaire is on Cyber-Sickness
 
