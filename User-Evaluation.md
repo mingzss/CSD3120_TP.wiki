@@ -33,6 +33,7 @@ For this question, most users agree that they felt the sense of "being there" in
 For presence, the post-interview question we asked the users were:
 ### What were some features or interactions that were not realistic and broke immersion in the virtual world?
 One particular response for this was:
+
 "While the meshes in the environment had a realistic shape, they were also pretty much also completely untextured. This definitely would not occur in the real world and hence it made me feel like I was not really there".
 
 This answer was very valid in our case, as we did not have the time to find free and usable realistic models with textures for our environment and props. However, it gave us a good insight into why they might have rated presence on a lower scale overall.
@@ -53,6 +54,7 @@ This question was quite an important one for our application, as we did not real
 For flow, the post-interview question we had asked the users were:
 ### What was the most enjoyable about your experiences in the virtual world?
 One particular response for this was:
+
 "The most enjoyable experience for me was spawning many molecules and just throwing them around. Sometimes I accidentally threw it into the beaker and it just went in. I did not know that I could do that and I was like 'Woah wait!'".
 
 This answer gave us insight that this user generally loves the physics involved when throwing molecules around, and having that indispensable tray to spawn all the play toy molecules to mess around with. Although it may not have been the goal feature that our team was striving for in the application, we still felt that it contributed significantly for users to forget about the real world and just immerse themselves in the fun aspect of our application.
@@ -73,5 +75,6 @@ This question tackles eye strain in general and how hard it is for users to comp
 For cyber-sickness, the post-interview question we asked was:
 "Did you feel physically unwell in any particular way, and if so can you describe what you felt?"
 One particularly interesting response to this was:
+
 "My eyes felt a little tired after teleporting around the room many times, but I think it was just because some places I teleported to were places I was not supposed to go to."
 This feedback we gathered was valuable as we realized that users could easily teleport to areas in between meshes and the ground, and it instantly made them feel physically sick most likely due to the sudden change of space. Other than this feedback, most of the negative feedback we managed to gather was were users who mentioned that they were generally not comfortable being in virtual spaces for too long.
