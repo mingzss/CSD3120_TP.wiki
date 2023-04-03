@@ -17,7 +17,7 @@ However, we also asked a few questions in a short interview once their experienc
 
 The users rate their experiences based on a set of fixed questions, and with this data, we can determine how well our project fares across each dimension of creating an immersive experience for our users. We selectively chose the questions, that stem mostly from the IPQ, FSS and VRSQ, that best evaluate the project we have created.
 
-We decided to showcase one question from each dimension in this wiki for evaluation here, but the full list of questions can be found in the excel sheet "[UserEvaluation.xlsx](../UserEvaluation.xlsx)". 
+We decided to showcase one question from each dimension in this wiki for evaluation here, but the full list of questions can be found in the excel sheet "[UserEvaluation.xlsx](../blob/main/UserEvaluation.xlsx)". 
 
 
 ## The first section of the questionnaire is on Presence.
