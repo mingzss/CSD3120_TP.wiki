@@ -40,6 +40,9 @@ One particular response for this was:
 
 This answer was very valid in our case, as we did not have the time to find free and usable realistic models with textures for our environment and props. However, it gave us a good insight into why they might have rated presence on a lower scale overall.
 
+## Adjustments Made after Evaluation
+Following up on the feedback, we definitely could not provide any textured versions of the environmental models that we had. Instead, we double-checked the scale of objects to make sure they look as realistic as possible, for eg. Tray, Beaker. We also made sure that the environment had the correct bounding boxes for physics objects, this made interactables collide with the environment accurately, to provide more realism.
+
 ## The second section of the questionnaire is on Flow.
 
 This section aims to evaluate how involved they feel in the virtual world, and how in control and enjoyable their experience in the virtual world is.
@@ -63,6 +66,9 @@ One particular response for this was:
 
 This answer gave us insight that this user generally loves the physics involved when throwing molecules around, and having that indispensable tray to spawn all the play toy molecules to mess around with. Although it may not have been the goal feature that our team was striving for in the application, we still felt that it contributed significantly for users to forget about the real world and just immerse themselves in the fun aspect of our application.
 
+## Adjustments Made after Evaluation
+To follow up on the feedback and questionnaire results, we tried to provide more guidance for users with GUI elements placed on objects of interest and hint at the user on what they could do in the virtual world. For eg. adding a text plane to the research computer to tell them how this feature works.
+
 ## The third and final section of the questionnaire is on Cyber-Sickness
 
 This section aims to evaluate how the virtual space we have created physically affects the user's experiences. Ideally, we try to aim for as few cyber-sickness symptoms as we can and check with them about what may be the cause of these issues.
@@ -78,9 +84,12 @@ This question tackles eye strain in general and how hard it is for users to comp
 
 For cyber-sickness, the post-interview question we asked was:
 
-"Did you feel physically unwell in any particular way, and if so can you describe what you felt?"
+### Did you feel physically unwell in any particular way, and if so can you describe what you felt?
 
 One particularly interesting response to this was:
 
 "My eyes felt a little tired after teleporting around the room many times, but I think it was just because some places I teleported to were places I was not supposed to go to."
 This feedback we gathered was valuable as we realized that users could easily teleport to areas in between meshes and the ground, and it instantly made them feel physically sick most likely due to the sudden change of space. Other than this feedback, most of the negative feedback we managed to gather was were users who mentioned that they were generally not comfortable being in virtual spaces for too long.
+
+## Adjustments Made after Evaluation
+One adjustment we had to make was to make sure the teleportation feature only teleported to places that made sense for the users, or basically fixing the locomotion bug that users had pointed out.
